@@ -1,0 +1,8 @@
+name: api-integration
+description: Patterns for REST API integration including authentication, rate limiting, error handling, and data transformation.
+allowed_tools:
+  - bash
+  - web_fetch
+  - read_file
+  - write_file
+resources: []

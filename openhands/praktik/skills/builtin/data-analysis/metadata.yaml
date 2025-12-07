@@ -1,0 +1,17 @@
+name: data-analysis
+description: Pandas patterns, statistics, data transformation, and visualization for data analysis tasks.
+allowed_tools:
+  - bash
+  - read_file
+  - write_file
+  - edit_file
+resources:
+  - name: pandas_patterns
+    path: resources/pandas_patterns.py
+    description: Common pandas data manipulation patterns
+  - name: statistics
+    path: resources/statistics.py
+    description: Statistical analysis utilities
+  - name: visualization
+    path: resources/visualization.py
+    description: Data visualization helpers

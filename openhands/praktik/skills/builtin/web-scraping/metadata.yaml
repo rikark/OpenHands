@@ -1,0 +1,18 @@
+name: web-scraping
+description: Techniques for reliable web scraping including rate limiting, pagination handling, anti-bot avoidance, and data validation.
+allowed_tools:
+  - bash
+  - web_fetch
+  - read_file
+  - write_file
+  - edit_file
+resources:
+  - name: pagination
+    path: resources/pagination.py
+    description: Pagination handling utilities for multi-page scraping
+  - name: rate_limiter
+    path: resources/rate_limiter.py
+    description: Rate limiting decorator to avoid overwhelming servers
+  - name: data_validator
+    path: resources/data_validator.py
+    description: Data validation utilities for scraped content
