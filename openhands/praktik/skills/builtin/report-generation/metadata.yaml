@@ -1,0 +1,7 @@
+name: report-generation
+description: Patterns for generating structured reports including markdown, HTML, PDF, and data exports.
+allowed_tools:
+  - bash
+  - read_file
+  - write_file
+resources: []
